@@ -28,7 +28,6 @@ tests/                  基础测试
 - DSH Bridge 插件源码
 - Hermes 侧 HTTP 工具脚本
 - 运行时目录与启动脚本
-- GitHub Actions 基础校验
 
 ## 快速开始
 
