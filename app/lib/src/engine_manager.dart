@@ -3,6 +3,8 @@ import 'package:flutter/services.dart';
 class EngineManager {
   static const MethodChannel _channel = MethodChannel('dsh_hermes_unified/engine');
 
+  const EngineManager();
+
   static const Set<String> allowedScripts = {
     'bootstrap.sh',
     'install-hermes.sh',
