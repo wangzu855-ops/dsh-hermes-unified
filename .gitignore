@@ -7,6 +7,7 @@ build/
 *.log
 *.tgz
 *.tar.gz
+dist/
 __pycache__/
 *.pyc
 node_modules/
