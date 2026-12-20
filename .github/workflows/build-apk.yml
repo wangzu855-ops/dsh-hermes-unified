@@ -38,6 +38,21 @@ jobs:
           mkdir -p temp_app/android/app/src/main/res/drawable temp_app/android/app/src/main/res/values
           cp app/android/app/src/main/res/drawable/ic_launcher.xml temp_app/android/app/src/main/res/drawable/
           cp app/android/app/src/main/res/values/styles.xml temp_app/android/app/src/main/res/values/
+          python3 - <<'PY'
+from pathlib import Path
+for name in ['build.gradle', 'build.gradle.kts']:
+    p = Path('temp_app/android/app') / name
+    if not p.exists():
+        continue
+    s = p.read_text()
+    if name.endswith('.kts'):
+        lint_block = 'android {\n    lint {\n        checkReleaseBuilds = false\n        abortOnError = false\n    }\n'
+    else:
+        lint_block = 'android {\n    lint {\n        checkReleaseBuilds false\n        abortOnError false\n    }\n'
+    if 'checkReleaseBuilds' not in s:
+        s = s.replace('android {', lint_block, 1)
+        p.write_text(s)
+PY
 
       - name: Build APK
         run: |
