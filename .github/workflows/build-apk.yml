@@ -30,14 +30,14 @@ jobs:
           rm -rf temp_app
           flutter create --org com.example --project-name dsh_hermes_unified --platforms=android temp_app
           rm -rf temp_app/lib
-          cp -R lib temp_app/lib
-          cp pubspec.yaml temp_app/pubspec.yaml
+          cp -R app/lib temp_app/lib
+          cp app/pubspec.yaml temp_app/pubspec.yaml
           mkdir -p temp_app/android/app/src/main/kotlin/com/example/dsh_hermes_unified
-          cp android/app/src/main/kotlin/com/example/dsh_hermes_unified/*.kt temp_app/android/app/src/main/kotlin/com/example/dsh_hermes_unified/
-          cp android/app/src/main/AndroidManifest.xml temp_app/android/app/src/main/AndroidManifest.xml
+          cp app/android/app/src/main/kotlin/com/example/dsh_hermes_unified/*.kt temp_app/android/app/src/main/kotlin/com/example/dsh_hermes_unified/
+          cp app/android/app/src/main/AndroidManifest.xml temp_app/android/app/src/main/AndroidManifest.xml
           mkdir -p temp_app/android/app/src/main/res/drawable temp_app/android/app/src/main/res/values
-          cp android/app/src/main/res/drawable/ic_launcher.xml temp_app/android/app/src/main/res/drawable/
-          cp android/app/src/main/res/values/styles.xml temp_app/android/app/src/main/res/values/
+          cp app/android/app/src/main/res/drawable/ic_launcher.xml temp_app/android/app/src/main/res/drawable/
+          cp app/android/app/src/main/res/values/styles.xml temp_app/android/app/src/main/res/values/
 
       - name: Build APK
         run: |
