@@ -1,0 +1,10 @@
+- insert:
+    - id: dsh-hermes-bridge
+      name: '@local/dsh-hermes-bridge'
+      config:
+        routePrefix: /hermes
+        token: CHANGE_ME
+        outboxDir: /root/bridge/outbox
+        defaultCwd: /root/workspace
+        defaultPreset: standard
+        maxPromptChars: 200000

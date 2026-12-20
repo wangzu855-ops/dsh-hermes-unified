@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hermes 任务桥",
+    "description": "向 Hermes 暴露本地 DSH 任务接口，任务由 DSH 会话执行并写回结果。",
+    "detail": "docs/DETAIL.md"
+  }
+}

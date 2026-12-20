@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hermes task bridge",
+    "description": "Exposes local DSH task endpoints to Hermes and writes task results back to an outbox.",
+    "detail": "docs/DETAIL.md"
+  }
+}

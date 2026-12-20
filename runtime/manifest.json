@@ -1,0 +1,20 @@
+{
+  "name": "dsh-hermes-unified-runtime",
+  "version": "0.1.0",
+  "components": {
+    "dsh": {
+      "port": 3080,
+      "home": "dsh/home",
+      "workspace": "dsh/workspace"
+    },
+    "hermes": {
+      "port": 9119,
+      "home": "hermes/home",
+      "workspace": "hermes/workspace"
+    },
+    "bridge": {
+      "tokenFile": "bridge/token.txt",
+      "outbox": "bridge/outbox"
+    }
+  }
+}
